@@ -1,0 +1,14 @@
+{
+  "alice": {
+    "salt": "d6379f675badfed51785558efeba1db0",
+    "hash": "1b486920de4df5bfc2413331d05bd0235ad98b229dd95f4bd76b21abc056adc2",
+    "balance": 1000,
+    "failed": 0
+  },
+  "bob": {
+    "salt": "0581fdc9c3706b5c97e79b97431f7d60",
+    "hash": "88e4722de53fec9f0bf9b73d149debc8e69b3001a727a0151be230d29bdaf1cb",
+    "balance": 50,
+    "failed": 0
+  }
+}
